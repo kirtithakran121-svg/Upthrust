@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment- Figma</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Oooh+Baby&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #fff;
+      }
+
+      /* ---------- NAV ---------- */
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 14px 30px;
+        background: #9a9a9a;
+      }
+
+      .logo {
+        font-weight: 700;
+      }
+
+      .menu {
+        display: flex;
+        gap: 10px;
+        background: #000;
+        padding: 8px 14px;
+        border-radius: 30px;
+      }
+
+      .menu a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 13px;
+        padding: 6px 10px;
+        border-radius: 20px;
+      }
+
+      .nav-btn {
+        background: #000;
+        color: #fff;
+        border: 2px solid red;
+        padding: 8px 16px;
+        border-radius: 30px;
+      }
+
+      /* ---------- HERO ---------- */
+      .hero {
+        background: #000;
+        color: #fff;
+        padding: 50px 40px;
+        display: flex;
+        gap: 40px;
+        height: 60vh;
+      }
+
+      .left {
+        flex: 1;
+      }
+
+      .left h1 {
+        font-size: 42px;
+        line-height: 1.2;
+        margin-bottom: 15px;
+      }
+
+      .left p {
+        color: #ccc;
+        max-width: 460px;
+      }
+
+      .btn {
+        margin-top: 22px;
+        padding: 12px 24px;
+        background: red;
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+      }
+
+      /* ---------- LOGOS FIX ---------- */
+      .logos {
+        display: flex;
+        gap: 28px;
+        align-items: center;
+        margin-top: 32px;
+        flex-wrap: wrap;
+      }
+
+      .logos img {
+        height: 26px;
+        object-fit: contain;
+        opacity: 0.85;
+      }
+
+      /* ---------- IMAGE GRID FIX ---------- */
+      .right {
+        flex: 1;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        /* tighter gap */
+      }
+
+      .right-child {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .right-child img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      .img {
+        width: 100%;
+        /* height: 190px; */
+        object-fit: cover;
+        /* border-radius: 12px; */
+        background: #222;
+      }
+
+      /* ---------- SERVICES ---------- */
+      .services {
+        max-width: 900px;
+        margin: auto;
+        padding: 80px 20px;
+      }
+
+      .services h2 {
+        text-align: center;
+        font-size: 34px;
+        margin-bottom: 10px;
+      }
+
+      .services p {
+        text-align: center;
+        color: #666;
+        margin-bottom: 50px;
+      }
+
+      .box {
+        background: #f5f5f5;
+        padding: 22px;
+        border-radius: 14px;
+        margin-bottom: 16px;
+      }
+
+      .box-head {
+        display: flex;
+        justify-content: space-between;
+        font-weight: 600;
+      }
+
+      .box-text {
+        margin-top: 8px;
+        font-size: 14px;
+        color: #555;
+        transition: 0.4s ease-in;
+        visibility: hidden;
+      }
+
+      .box:hover .box-text {
+        visibility: visible;
+      }
+
+      .cta-btn {
+        margin-top: 28px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 14px 22px;
+        background: linear-gradient(180deg, #1c1c1c, #000);
+        border: 1px solid #444;
+        border-radius: 16px;
+        color: #fff;
+        cursor: pointer;
+        box-shadow: 0 0 20px rgba(255, 255, 255, 0.08);
+      }
+
+      .cta-icon {
+        background: red;
+        width: 42px;
+        height: 42px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+      }
+
+      .cta-text {
+        text-align: left;
+      }
+
+      .cta-title {
+        display: block;
+        font-size: 15px;
+        font-weight: 600;
+      }
+
+      .cta-sub {
+        display: block;
+        font-size: 11px;
+        color: #aaa;
+        margin-top: 2px;
+      }
+
+      /* ---------- RESPONSIVE ---------- */
+      @media (max-width: 768px) {
+        .menu {
+          display: none;
+        }
+
+        .hero {
+          flex-direction: column;
+        }
+
+        .right {
+          grid-template-columns: 1fr;
+        }
+
+        .left h1 {
+          font-size: 30px;
+        }
+
+        .logos {
+          justify-content: center;
+        }
+      }
+
+      .head-text {
+        font-family: "Lato", sans-serif !important;
+
+        font-weight: 400;
+        font-style: italic;
+      }
+
+      /* test */
+      .scroll-container {
+        /* width: 300px; */
+        overflow: hidden;
+      }
+
+      .scroll-image-up {
+        display: flex;
+        flex-direction: column;
+        animation: scrollUp 8s linear infinite;
+      }
+
+      .scroll-image-down {
+        display: flex;
+        flex-direction: column;
+        animation: scrolldown 8s linear infinite;
+      }
+
+      @keyframes scrollUp {
+        0% {
+          transform: translateY(100%);
+        }
+
+        100% {
+          transform: translateY(-100%);
+        }
+      }
+
+      @keyframes scrolldown {
+        0% {
+          transform: translateY(-100%);
+        }
+
+        100% {
+          transform: translateY(100%);
+        }
+      }
+
+      .zoom-in:hover {
+        transform: scale(1.4);
+        transition: transform 0.4s ease-in-out;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- NAV -->
+    <div class="nav">
+      <div class="logo">Upthrust</div>
+
+      <div class="menu">
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Work</a>
+        <a href="#">Creative Library</a>
+        <a href="#">Hear From Them</a>
+        <a href="#">Pricing</a>
+      </div>
+
+      <button class="nav-btn">Show Us 🚀 How To Scale</button>
+    </div>
+
+    <!-- HERO -->
+    <div class="hero">
+      <div class="left">
+        <h1>Scale Your Store To<br />45 Lakhs+ A Month</h1>
+        <p>
+          Through scroll-stopping creatives and ruthless conversion optimization
+          that convert visitors into buyers.
+        </p>
+
+        <button class="cta-btn">
+          <div class="cta-icon">🚀</div>
+          <div class="cta-text">
+            <span class="cta-title">Scale My Store</span>
+            <span class="cta-sub">(FRIENDLY TOUR, NOT A SALES PITCH)</span>
+          </div>
+        </button>
+        <!-- LOGOS -->
+        <div class="logos">
+          <img class="img1" src="./image/dell.jpeg" alt="img1" />
+          <img class="img1" src="./image/neon.jpeg" alt="img3" />
+
+          <img class="img1" src="./image/shopp.jpeg" alt="img4" />
+          <img class="img1" src="./image/spartan.jpeg" alt="img5" />
+          <img class="img1" src="./image/zipnow.jpeg" alt="img6" />
+        </div>
+      </div>
+
+      <!-- IMAGE GRID -->
+      <div class="right scroll-container">
+        <div class="right-child scroll-image-up">
+          <img class="img" src="./image/image1.png" alt="img1" />
+          <img class="img" src="./image/img2.png" alt="img2" />
+          <img class="img" src="./image/img3.png" alt="img3" />
+        </div>
+        <div class="right-child scroll-image-down">
+          <img class="img" src="./image/img4.png" alt="img4" />
+          <img class="img" src="./image/img5.png" alt="img5" />
+          <img class="img" src="./image/img6.png" alt="img6" />
+        </div>
+        <div class="right-child scroll-image-up">
+          <img class="img" src="./image/img7.png" alt="img7" />
+          <img class="img" src="./image/img8.png" alt="img8" />
+          <img class="img" src="./image/img9.png" alt="img9" />
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="services">
+      <h2>
+        A Simple, Effective And Functional<br />Way To<span class="head-text">
+          Scale Your Store</span
+        >
+      </h2>
+      <p>Everything you need to acquire, convert and retain customers</p>
+
+      <div class="box">
+        <div class="box-head">
+          <span class="zoom-in">Tech & Development</span><span>+</span>
+        </div>
+        <div class="box-text">
+          Meta Ads · Google Ads · Multi-channel attribution · Lower CAC
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="box-head">
+          <span class="zoom-in">Creative Production</span><span>+</span>
+        </div>
+        <div class="box-text">
+          UGC Videos · Static Creatives · Rapid Testing
+        </div>
+      </div>
+      <div class="box">
+        <div class="box-head">
+          <span class="zoom-in">Website Design</span><span>+</span>
+        </div>
+        <div class="box-text">Shopify store, CRO, mobile-first layout</div>
+      </div>
+
+      <div class="box">
+        <div class="box-head">
+          <span class="zoom-in">Marketplace Management</span><span>+</span>
+        </div>
+        <div class="box-text">Amazon PPC, SEO optimization, Flipkart ads</div>
+      </div>
+    </div>
+  </body>
+</html>
